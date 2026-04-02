@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>José Carlos Aznar Lorente | Abogado ICA Sevilla</title>
+    <style>
+        :root { --legal-blue: #0a2540; --gold: #c5a059; --bg: #f4f7f9; --white: #ffffff; }
+        body { font-family: 'Georgia', serif; line-height: 1.6; color: #333; margin: 0; background: var(--bg); }
+        
+        /* Modificación del Header para incluir la foto */
+        header { 
+            background: var(--legal-blue); 
+            color: var(--white); 
+            padding: 40px 20px; 
+            text-align: center; 
+            border-bottom: 5px solid var(--gold);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .profile-photo {
+            width: 120px; /* Tamaño de la foto */
+            height: 120px;
+            border-radius: 50%; /* Foto circular */
+            border: 4px solid var(--gold); /* Borde dorado */
+            object-fit: cover; /* Asegura que la cara se vea bien */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+
+        .name-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .name { font-size: 2.4rem; margin: 0; text-transform: uppercase; letter-spacing: 1px; }
+        .credential { color: var(--gold); font-size: 1.1rem; margin-top: 10px; font-weight: bold; }
+
+        .container { max-width: 950px; margin: 30px auto; background: var(--white); padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-radius: 4px; }
+        
+        /* Sección de Contacto Rápido */
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; background: #f9f9f9; padding: 25px; border: 1px solid #eee; margin-bottom: 40px; text-align: center; }
+        .contact-item b { display: block; color: var(--legal-blue); text-transform: uppercase; font-size: 0.8rem; margin-bottom: 5px; }
+        .contact-item a { color: #333; text-decoration: none; font-weight: bold; }
+
+        h2 { border-bottom: 2px solid var(--gold); color: var(--legal-blue); padding-bottom: 8px; font-variant: small-caps; margin-top: 40px; }
+        
+        .grid-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px; }
+        .card { padding: 20px; border-left: 4px solid var(--legal-blue); background: #fff; box-shadow: 2px 2px 5px rgba(0,0,0,0.02); }
+        .card h3 { margin-top: 0; color: var(--legal-blue); font-size: 1.1rem; }
+
+        /* Botones de Acción */
+        .action-buttons { text-align: center; margin-top: 40px; display: flex; flex-direction: column; gap: 15px; align-items: center; }
+        .btn { padding: 15px 35px; text-decoration: none; font-weight: bold; border-radius: 4px; transition: 0.3s; width: 280px; text-align: center; font-family: sans-serif; }
+        .btn-whatsapp { background: #25D366; color: white; }
+        .btn-email { background: var(--legal-blue); color: white; }
+        .btn:hover { opacity: 0.9; transform: scale(1.02); }
+
+        .tsja-box { background: var(--legal-blue); color: white; padding: 30px; margin-top: 40px; border-radius: 4px; border-right: 8px solid var(--gold); }
+        footer { text-align: center; padding: 30px; font-size: 0.9rem; color: #777; }
+
+        /* Ajustes para móviles */
+        @media (max-width: 600px) {
+            .name { font-size: 1.8rem; }
+            header { padding: 30px 10px; }
+            .profile-photo { width: 100px; height: 100px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="foto_abogado.jpg" alt="José Carlos Aznar Lorente - Abogado" class="profile-photo">
+    
+    <div class="name-container">
+        <div class="name">José Carlos Aznar Lorente</div>
+        <div class="credential">Letrado Ejerciente desde 2004 | Colegiado 11.241 ICA Sevilla</div>
+    </div>
+</header>
+
+<div class="container">
+    <div class="contact-grid">
+        <div class="contact-item"><b>📍 Ubicación</b>Villanueva del Río y Minas. Avenida Constitución 47 (41350)</div>
+        <div class="contact-item"><b>📱 WhatsApp / Citas</b><a href="tel:+34635103939">635 10 39 39</a></div>
+        <div class="contact-item"><b>✉️ Correo Electrónico</b><a href="mailto:josecanz@yahoo.es">josecanz@yahoo.es</a></div>
+    </div>
+
+    <section>
+        <h2>Servicios Jurídicos Integrales</h2>
+        <p>Con más de dos décadas de experiencia en el sector legal, ofrezco un asesoramiento basado en la excelencia y resultados acreditados en las siguientes áreas:</p>
+        
+        <div class="grid-areas">
+            <div class="card">
+                <h3>Seguridad Social e Incapacidades</h3>
+                <p>Especialista en pensiones de invalidez, jubilación y procesos judiciales contra el INSS.</p>
+            </div>
+            <div class="card">
+                <h3>Derecho General y Civil</h3>
+                <p>Gestión de contratos, reclamaciones de deuda, herencias y derecho de familia (divorcios).</p>
+            </div>
+            <div class="card">
+                <h3>Tráfico y Accidentes</h3>
+                <p>Defensa de víctimas de accidentes de circulación para la obtención de la máxima indemnización.</p>
+            </div>
+            <div class="card">
+                <h3>Derecho Laboral</h3>
+                <p>Despidos, reclamaciones salariales y defensa integral en la Jurisdicción de lo Social.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="tsja-box">
+        <h3 style="color: var(--gold); margin-top: 0;">Trayectoria de Éxito en el TSJA</h3>
+        <p>Especialista en <strong>Recursos de Suplicación ante el Tribunal Superior de Justicia de Andalucía</strong>. Mi experiencia de 22 años permite abordar la segunda instancia con plenas garantías para revertir sentencias desfavorables.</p>
+    </div>
+
+    <section class="action-buttons">
+        <h2>Solicite su Cita</h2>
+        <p>Atención directa y personalizada para su caso.</p>
+        
+        <a href="https://wa.me/34635103939?text=Hola%20Sr.%20Aznar,%20le%20contacto%20desde%20su%20web%20para%20solicitar%20una%20cita." class="btn btn-whatsapp" target="_blank">
+            RESERVAR CITA POR WHATSAPP
+        </a>
+
+        <a href="mailto:josecanz@yahoo.es" class="btn btn-email">
+            ENVIAR CORREO ELECTRÓNICO
+        </a>
+    </section>
+</div>
+
+<footer>
+    <p><strong>Bufete José Carlos Aznar Lorente</strong><br>
+    Colegiado 11.241 - Ilustre Colegio de Abogados de Sevilla<br>
+    Ejercicio Profesional desde el año 2004</p>
+</footer>
+
+</body>
+</html>
